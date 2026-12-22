@@ -7,12 +7,12 @@ plugins {
 
 android {
     namespace = "com.adrien.assistant"
-    compileSdk = 37
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "com.adrien.assistant.v12"
         minSdk = 26
-        targetSdk = 37
+        targetSdk = 35
         versionCode = 12
         versionName = "1.2.0"
 
