@@ -37,7 +37,7 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
 
-    5kotlinOptions {
+    kotlinOptions {
         jvmTarget = "17"
     }
 
